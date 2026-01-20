@@ -1,0 +1,32 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Login</title>
+</head>
+<body>
+
+<h2>Login</h2>
+
+<input id="email" placeholder="Email"><br><br>
+<input id="password" type="password" placeholder="Password"><br><br>
+
+<button onclick="login()">Login</button>
+
+<p id="msg"></p>
+
+<script>
+function login(){
+  let savedUser = JSON.parse(localStorage.getItem("user"));
+
+  if(email.value == savedUser.email && password.value == savedUser.password){
+    alert("Login Success");
+    window.location.href = "index.html";
+  } else {
+    msg.innerHTML = "Invalid Login";
+  }
+}
+</script>
+
+</body>
+</html>
